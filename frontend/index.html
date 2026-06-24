@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DocuFlow Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DocuFlow Pro 🚀</h1>
+        <p>Sube tus archivos para procesar</p>
+
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <!-- SECCIÓN PDFS -->
+            <div class="section">
+                <label>1. Selecciona los Certificados (PDFs):</label>
+                <input type="file" name="pdfs" multiple required accept=".pdf">
+            </div>
+
+            <!-- SECCIÓN EXCEL -->
+            <div class="section">
+                <label>2. Selecciona el Formato de Excel (Plantilla):</label>
+                <input type="file" name="plantilla" required accept=".xlsx">
+            </div>
+            
+            <button type="submit" class="btn-process">Vincular y Generar Reporte</button>
+        </form>
+    </div>
+</body>
+</html>
